@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Data, Checkpoints & Experiment Outputs
+data/
+dataset/
+pretrained_models/
+experiments/
+checkpoints/
+outputs/
+logs/
+runs/
+wandb/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.npy
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

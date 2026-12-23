@@ -1,0 +1,14 @@
+torch
+torchvision
+numpy
+Pillow
+opencv-python
+matplotlib
+tqdm
+diffusers
+accelerate
+albumentations
+facenet-pytorch
+torchmetrics
+torch-dct
+wandb
